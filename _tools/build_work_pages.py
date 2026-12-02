@@ -11,7 +11,7 @@ import re
 from html import escape
 from pathlib import Path
 
-SITE_URL = ""  # 公開後に入れる（最後の / は不要）
+SITE_URL = "https://koe-ai414.github.io"  # 公開したサイトのURL（最後の / は不要）
 
 ROOT = Path(__file__).resolve().parent.parent
 TYPE_LABEL = {"self": "自主制作", "client": "依頼制作"}
