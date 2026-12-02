@@ -12,6 +12,7 @@
   poster   : サムネイル画像
   video    : サイト内の動画       tiktok : TikTok埋め込みのID（videoの代わり）
   tools    : 使用ツール
+  synopsis : あらすじ（ja＝日本語、en＝英語。段落ごとに分ける）
   description : 作品ページの説明文（なくてもOK）
   award    : 受賞（ハンコになります）
   extras   : 同じページにのせる別バージョン
@@ -27,13 +28,29 @@ window.WORKS = [
     "orientation": "landscape",
     "poster": "assets/works/yamada/poster.jpg",
     "video": "assets/works/yamada/yamada.mp4",
-    "tools": ["Higgsfield", "ElevenLabs", "Pollo AI"],
+    "tools": [
+      "Higgsfield",
+      "ElevenLabs",
+      "Pollo AI"
+    ],
+    "synopsis": {
+      "ja": [
+        "山田くんは学校に遅刻した。その日の放課後、先生は職員室で山田くんに遅刻した理由を聞く。その理由が意外なもので.... 山田くんの遅刻の理由とは…？",
+        "AI生成の短編コメディ。"
+      ],
+      "en": [
+        "Yamada was late for school. That day, after school, his teacher asks him in the staff room why he was late. The reason turns out to be something completely unexpected.... What was Yamada's reason for being late...?",
+        "An AI-generated short comedy."
+      ]
+    },
     "description": "MakeAI主催・PolloAI協賛の「動画AIハッカソン2026」で、3位をいただいた自主制作のショートアニメーションです。",
     "award": {
-      "rank": "3位", "rankEn": "3RD PLACE",
+      "rank": "3位",
+      "rankEn": "3RD PLACE",
       "ring": "動画AIハッカソン2026 ✦ MakeAI主催 ✦ sponsored by PolloAI ✦ ",
       "org": "MakeAI主催 sponsored by PolloAI",
-      "name": "動画AIハッカソン2026", "result": "3位"
+      "name": "動画AIハッカソン2026",
+      "result": "3位"
     },
     "extras": [
       {
@@ -43,7 +60,11 @@ window.WORKS = [
         "duration": "2:06",
         "poster": "assets/works/yamada/poster-2min.jpg",
         "video": "assets/works/yamada/yamada-2min.mp4",
-        "tools": ["Higgsfield", "ElevenLabs"]
+        "tools": [
+          "Higgsfield",
+          "ElevenLabs",
+          "Filmora"
+        ]
       }
     ]
   },
@@ -56,7 +77,24 @@ window.WORKS = [
     "orientation": "landscape",
     "poster": "assets/works/greenlight/poster.jpg",
     "video": "assets/works/greenlight/greenlight.mp4",
-    "tools": ["ElevenLabs", "Higgsfield"],
+    "tools": [
+      "ElevenLabs",
+      "Higgsfield"
+    ],
+    "synopsis": {
+      "ja": [
+        "AI動画コンテストの締め切りまで、残り22時間。それなのに彼は、まだ応募作品のテーマを決められずにいる。",
+        "彼の頭の中では、コンテスト作品のテーマを決めるための会議が始まる。",
+        "はたして彼は、締め切りまでに作品を完成させられるのか？",
+        "本作は予告編として制作しました。画像のほぼすべてをElevenCreativeで生成し、効果音・セリフの声・音楽もすべてElevenCreativeで制作しています。映像の一部もElevenCreativeで生成し、作品の終盤で使用しています。"
+      ],
+      "en": [
+        "Only 22 hours left until the AI video contest deadline, and he still can't settle on a theme for his entry.",
+        "Inside his head, a council goes into session to decide the theme of his contest piece.",
+        "Will he finish the piece before the deadline?",
+        "This piece was made as a trailer. Almost all of the images were generated with ElevenCreative, and all of the sound effects, dialogue voices, and music were produced with ElevenCreative. Part of the video was also generated with ElevenCreative, and it is used toward the end of the piece."
+      ]
+    },
     "description": "ElevenLabsのコンテスト「Year of More」に向けて制作した予告編です。"
   },
   {
@@ -68,7 +106,20 @@ window.WORKS = [
     "orientation": "landscape",
     "poster": "assets/works/kame/poster.jpg",
     "video": "assets/works/kame/kame.mp4",
-    "tools": ["TapNow", "ElevenLabs"]
+    "tools": [
+      "TapNow",
+      "ElevenLabs"
+    ],
+    "synopsis": {
+      "ja": [
+        "ある日、うさぎとかめは、ささいなことから言い合いになり、ある勝負をすることに。",
+        "勝負に勝つのは、はたしてうさぎか、それともかめか……。"
+      ],
+      "en": [
+        "One day, the rabbit and the tortoise get into an argument over something trivial, and decide to settle it with a contest.",
+        "Who will win — the rabbit, or the tortoise...?"
+      ]
+    }
   },
   {
     "id": "vampire",
@@ -79,13 +130,18 @@ window.WORKS = [
     "orientation": "landscape",
     "poster": "assets/works/vampire/poster.jpg",
     "video": "assets/works/vampire/vampire.mp4",
-    "tools": ["SousakuAI", "ElevenLabs"],
+    "tools": [
+      "SousakuAI",
+      "ElevenLabs"
+    ],
     "description": "SousakuAIの「Halloween Creation Cup 2026」で、Sousaku特別賞をいただいた作品です。",
     "award": {
-      "rank": "特別賞", "rankEn": "SPECIAL AWARD",
+      "rank": "特別賞",
+      "rankEn": "SPECIAL AWARD",
       "ring": "Halloween Creation Cup 2026 ✦ SousakuAI ✦ ",
       "org": "Halloween Creation Cup 2026｜SousakuAI",
-      "name": "Sousaku特別賞", "result": "受賞"
+      "name": "Sousaku特別賞",
+      "result": "受賞"
     }
   },
   {
@@ -97,7 +153,9 @@ window.WORKS = [
     "orientation": "portrait",
     "poster": "assets/works/newtake/poster.jpg",
     "video": "assets/works/newtake/newtake.mp4",
-    "tools": ["Newtake"],
+    "tools": [
+      "Newtake"
+    ],
     "description": "AI動画制作ツール「Newtake」のPR動画として制作しました。"
   },
   {
@@ -110,7 +168,9 @@ window.WORKS = [
     "orientation": "portrait",
     "poster": "assets/works/flova/poster.jpg",
     "tiktok": "7713944450849983752",
-    "tools": ["Flova AI"],
+    "tools": [
+      "Flova AI"
+    ],
     "description": "AI動画制作ツール「Flova AI」の新バージョン「Flova 1.5」のPR動画として制作しました。Amazonの商品リンク1つから、エチケットブラシの広告動画を作っています。"
   }
 ];

@@ -21,6 +21,7 @@ TOOL_LINKS = {
     "Pollo AI": "https://pollo.ai/",
     "SousakuAI": "https://sousaku.ai/",
     "Flova AI": "https://flova.ai/",
+    "Filmora": "https://filmora.wondershare.jp/",
     "DomoAI": "https://www.domoai.app/",
     "Vidu": "https://www.vidu.com/ja",
     "AZ8": "https://az8.art/ja",
@@ -85,9 +86,19 @@ def page(w, prev_w, next_w):
     og_url = f'{SITE_URL}/works/{w["id"]}.html' if SITE_URL else ""
 
     text_parts = []
+    syn = w.get("synopsis")
+    if syn:
+        ja = "".join(f"<p>{e(x)}</p>" for x in syn.get("ja", []))
+        en = "".join(f"<p>{e(x)}</p>" for x in syn.get("en", []))
+        block = f'<p class="wp-label">STORY</p>\n        <div class="wp-synopsis">{ja}</div>'
+        if en:
+            block += f'\n        <div class="wp-synopsis-en" lang="en">{en}</div>'
+        text_parts.append(block)
     if w.get("description"):
-        text_parts.append(f'<p class="wp-label">ABOUT THIS WORK</p>\n        <p>{e(w["description"])}</p>')
-    text_parts.append(f'<p class="wp-label"{" style=\"margin-top:34px\"" if w.get("description") else ""}>TOOLS</p>\n        {tools_html(w.get("tools"))}')
+        top = ' style="margin-top:34px"' if text_parts else ""
+        text_parts.append(f'<p class="wp-label"{top}>ABOUT THIS WORK</p>\n        <p>{e(w["description"])}</p>')
+    top = ' style="margin-top:34px"' if text_parts else ""
+    text_parts.append(f'<p class="wp-label"{top}>TOOLS</p>\n        {tools_html(w.get("tools"))}')
 
     award = w.get("award")
     award_html = ""
