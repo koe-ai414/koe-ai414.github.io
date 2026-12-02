@@ -134,6 +134,16 @@ window.WORKS = [
       "SousakuAI",
       "ElevenLabs"
     ],
+    "synopsis": {
+      "ja": [
+        "大きな館でひとり暮らしをしている、暇を持て余したヴァンパイア。",
+        "ある日、あまりにも暇すぎて、とある遊びを始めることに……。"
+      ],
+      "en": [
+        "A vampire with far too much time on his hands lives all alone in a huge mansion.",
+        "One day, bored out of his mind, he decides to start a certain little game...."
+      ]
+    },
     "description": "SousakuAIの「Halloween Creation Cup 2026」で、Sousaku特別賞をいただいた作品です。",
     "award": {
       "rank": "特別賞",
