@@ -344,10 +344,38 @@
   const fill = $(".loader-fill");
   const pctEl = $(".loader-pct span");
   const lm = $(".loader-marmot");
-  document.body.classList.add("is-loading");
-  // 開くたびに Works（いちばん上）から始める
+  // ローディングは、サイトを開いた最初の1回だけ（同じタブで2回目以降は出さない）
+  const SEEN_KEY = "koei-opening-seen";
+  const skipLoader = document.documentElement.classList.contains("no-loader");
+  // 開くたびに Works（いちばん上）から始める（#about などの指定があるときはそこへ）
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   if (!location.hash) scrollTo(0, 0);
+
+  // 作品ページから「ABOUT」などで来たとき、その場所へ移動（作品一覧を作ったあとで）
+  function jumpToHash() {
+    if (!location.hash) return;
+    let t = null;
+    try { t = document.querySelector(location.hash); } catch { t = null; }
+    if (t) t.scrollIntoView({ behavior: "instant", block: "start" });
+  }
+
+  function startPage() {
+    startReveal();
+    if (window.Stamp) window.Stamp.observe(grid);
+    buildPath();
+    requestAnimationFrame(tick);
+  }
+
+  if (skipLoader) {
+    loader.remove();
+    startPage();
+    requestAnimationFrame(jumpToHash);
+    if (document.fonts) document.fonts.ready.then(jumpToHash);
+    return;
+  }
+  document.body.classList.add("is-loading");
+  // 一度ローディングを見たら（途中でほかのページへ行っても）、次からは出さない
+  try { sessionStorage.setItem(SEEN_KEY, "1"); } catch { /* 保存できなくても動く */ }
 
   const srcs = ["assets/marmot-run-10frames.png", "assets/marmot-stand.png", "assets/marmot-about.jpg"];
   let loaded = 0;
@@ -383,10 +411,8 @@
     setTimeout(() => {
       loader.classList.add("is-done");
       document.body.classList.remove("is-loading");
-      startReveal();
-      if (window.Stamp) window.Stamp.observe(grid);
-      buildPath();
-      requestAnimationFrame(tick);
+      jumpToHash();
+      startPage();
     }, reduceMotion ? 0 : 650);
   }
 

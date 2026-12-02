@@ -16,6 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Shippori+Mincho:wght@800&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>
+    // 2回目以降（同じタブで、もう一度トップに来たとき）はローディングを出さない
+    try { if (sessionStorage.getItem("koei-opening-seen")) document.documentElement.classList.add("no-loader"); } catch (e) {}
+  </script>
   <link rel="preload" as="image" href="assets/marmot-run-10frames.png">
   <link rel="preload" as="image" href="assets/marmot-stand.png">
 </head>

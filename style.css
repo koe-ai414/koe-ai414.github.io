@@ -43,6 +43,7 @@ button { font: inherit; color: inherit; }
   transition: opacity .7s ease, visibility .7s;
 }
 #loader.is-done { opacity: 0; visibility: hidden; }
+.no-loader #loader { display: none; }
 .loader-inner { width: min(560px, 82vw); text-align: center; }
 .loader-name {
   margin: 0 0 56px;
