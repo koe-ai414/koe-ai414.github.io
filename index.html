@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Koei / こうえい — AI Video Creator</title>
+  <meta name="description" content="AI映像クリエイター Koei / こうえい のポートフォリオ。アニメーション、ミュージックビデオ、ショート動画。">
+  <link rel="icon" href="assets/marmot-cursor.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Shippori+Mincho:wght@800&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="assets/marmot-run-10frames.png">
+  <link rel="preload" as="image" href="assets/marmot-stand.png">
+</head>
+<body>
+
+  <!-- 1. オープニング ローディング -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <p class="loader-name">Koei / こうえい</p>
+      <div class="loader-track-wrap">
+        <div class="marmot loader-marmot is-running">
+          <div class="marmot-run"></div>
+          <img class="marmot-stand" src="assets/marmot-stand.png" alt="">
+        </div>
+        <div class="loader-track"><div class="loader-fill"></div></div>
+      </div>
+      <p class="loader-pct"><span>0</span>%</p>
+    </div>
+  </div>
+
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <a class="logo" href="#home">Koei / こうえい</a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="#home">HOME</a>
+      <a href="#works">WORKS</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <!-- ジグザグの道とマーモット（動画の裏側を走る） -->
+  <div id="trail" aria-hidden="true">
+    <svg class="trail-svg"><path class="trail-path" d=""></path></svg>
+    <div class="marmot runner">
+      <div class="marmot-run"></div>
+      <img class="marmot-stand" src="assets/marmot-stand.png" alt="">
+    </div>
+  </div>
+
+  <main id="home">
+
+    <!-- 2. Works -->
+    <section id="works" class="section works">
+      <div class="section-head">
+        <h2 class="section-title">Works</h2>
+        <div class="tabs" role="tablist" aria-label="作品の種類">
+          <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">すべて</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="self">自主制作</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="client">依頼制作</button>
+          <span class="tab-line" aria-hidden="true"></span>
+        </div>
+      </div>
+      <!-- 作品は works.js で編集します -->
+      <ul class="works-grid" id="worksGrid"></ul>
+    </section>
+
+    <!-- 3. About & CPP -->
+    <section id="about" class="section about">
+      <div class="about-wrap reveal">
+        <figure class="about-visual">
+          <img src="assets/marmot-about.jpg" alt="油彩で描いた丸眼鏡のマーモット" width="900" height="900" loading="lazy">
+        </figure>
+        <div class="about-text">
+          <h2 class="section-title">About</h2>
+          <p class="about-name">Koei <span>/ こうえい</span></p>
+          <p class="about-role">AI Video Creator</p>
+          <div class="about-ja">
+            <p>2年半ほど、プログラマとしてアプリ、Webサイト作成を経験しております。<br>その後、2025年からAIでの作品作りを始めました。</p>
+            <p>楽しみながらさまざまな作品作りに挑戦しております。<br>動画作成だけではなく、LP作成等のご依頼もお受けしています。</p>
+          </div>
+          <div class="about-en" lang="en">
+            <p>I spent about two and a half years as a programmer, building apps and websites. In 2025, I started creating works with AI.</p>
+            <p>I enjoy taking on all kinds of creative challenges. Besides video production, I also accept requests for landing pages (LP) and more.</p>
+          </div>
+          <ul class="sns">
+            <li><a href="https://www.tiktok.com/@neural.films.ai" target="_blank" rel="noopener noreferrer">TikTok<span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.youtube.com/@koe_ai414" target="_blank" rel="noopener noreferrer">YouTube<span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://x.com/koe_ai414" target="_blank" rel="noopener noreferrer">X<span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cpp reveal">
+        <h3 class="cpp-title">Creative Partner Program</h3>
+        <ul class="cpp-list">
+          <li><a href="https://www.domoai.app/" target="_blank" rel="noopener noreferrer">DomoAI</a></li>
+          <li><a href="https://pollo.ai/" target="_blank" rel="noopener noreferrer">Pollo AI</a></li>
+          <li><a href="https://www.vidu.com/ja" target="_blank" rel="noopener noreferrer">Vidu</a></li>
+          <li><a href="https://az8.art/ja" target="_blank" rel="noopener noreferrer">AZ8</a></li>
+          <li><a href="https://www.tunee.ai/" target="_blank" rel="noopener noreferrer">Tunee</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Contact -->
+    <section id="contact" class="section contact">
+      <div class="contact-wrap reveal">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-lead">お仕事のご依頼・ご相談は、こちらのフォームからお送りください。</p>
+
+        <!-- Web3Forms：access_key に自分のアクセスキーを入れると、メールに届きます -->
+        <form class="form" id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+          <input type="hidden" name="subject" value="ポートフォリオサイトからのお問い合わせ">
+          <input type="hidden" name="from_name" value="Koei Portfolio">
+          <!-- スパム対策（人には見えません） -->
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+
+          <div class="field">
+            <label for="f-name">お名前<em>必須</em></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-company">会社名・活動名</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="f-email">メールアドレス<em>必須</em></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-budget">ご予算<em>必須</em></label>
+              <input id="f-budget" name="budget" type="text" placeholder="例：10万円前後／ご相談したい" required>
+            </div>
+            <div class="field">
+              <label for="f-date">ご希望納品日</label>
+              <input id="f-date" name="deadline" type="date">
+            </div>
+          </div>
+          <fieldset class="field">
+            <legend>SNSやWebでの実績公開<em>必須</em></legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="publish" value="可能" required><span>可能</span></label>
+              <label class="choice"><input type="radio" name="publish" value="不可"><span>不可</span></label>
+              <label class="choice"><input type="radio" name="publish" value="要相談"><span>要相談</span></label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="f-message">お問い合わせ内容<em>必須</em></label>
+            <textarea id="f-message" name="message" rows="6" required></textarea>
+          </div>
+
+          <div class="form-foot">
+            <button class="submit" type="submit">送信する</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </div>
+          <!-- 送信ボタンの下：マーモットが正面を向いて立つ場所 -->
+          <div class="stand-spot" id="standSpot" aria-hidden="true"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <ul class="footer-sns">
+      <li><a href="https://www.tiktok.com/@neural.films.ai" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+      <li><a href="https://www.youtube.com/@koe_ai414" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+      <li><a href="https://x.com/koe_ai414" target="_blank" rel="noopener noreferrer">X</a></li>
+    </ul>
+    <p>© <span id="year"></span> Koei / こうえい</p>
+  </footer>
+
+  <!-- 作品の拡大プレビュー -->
+  <dialog class="modal" id="modal" aria-label="作品プレビュー">
+    <button class="modal-close" type="button" aria-label="閉じる">×</button>
+    <div class="modal-media" id="modalMedia"></div>
+    <div class="modal-info">
+      <p class="modal-type" id="modalType"></p>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <a class="modal-link" id="modalLink" href="#" target="_blank" rel="noopener noreferrer">本編を見る ↗</a>
+    </div>
+  </dialog>
+
+  <script src="works.js"></script>
+  <script src="stamp.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
