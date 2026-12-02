@@ -176,7 +176,7 @@
     let cur = navSections[0];
     navSections.forEach((s) => { if (s.getBoundingClientRect().top <= line) cur = s; });
     if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = navSections[navSections.length - 1];
-    navLinks.forEach((a) => a.classList.toggle("is-current", a.getAttribute("href") === "#" + cur.id));
+    navLinks.forEach((a) => a.classList.toggle("is-current", a.getAttribute("href").startsWith("#" + cur.id)));
   }
   addEventListener("scroll", () => { if (!navTicking) { navTicking = true; requestAnimationFrame(updateNav); } }, { passive: true });
   updateNav();

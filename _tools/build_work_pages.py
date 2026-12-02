@@ -139,7 +139,7 @@ def page(w, prev_w, next_w):
     <nav class="nav" aria-label="メインメニュー">
       <a href="../index.html">HOME</a>
       <a href="../index.html#works" class="is-current">WORKS</a>
-      <a href="../index.html#about">ABOUT</a>
+      <a href="../index.html#about-top">ABOUT</a>
       <a href="../index.html#contact">CONTACT</a>
     </nav>
   </header>
