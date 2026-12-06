@@ -486,6 +486,10 @@ main { position: relative; }
   .wp-tiktok { width: min(340px, 100%, calc((100vh - 230px) * 325 / 578)); }
 }
 
+/* 応募中の一言・細かいクレジット */
+.wp-entry { display: inline-block; margin: 0 0 14px !important; padding: 6px 14px; border-radius: 99px; background: var(--biscuit); font-size: 13px; font-weight: 700; color: var(--ink) !important; }
+.wp-credits { list-style: none; margin: 16px 0 0; padding: 0; font-size: 13px; line-height: 1.9; color: var(--sub); }
+
 /* あらすじ */
 .wp-synopsis p { margin: 0 0 .9em; color: #4a3d31; }
 .wp-synopsis-en { margin-top: 18px; padding-top: 16px; position: relative; }

@@ -94,11 +94,19 @@ def page(w, prev_w, next_w):
         if en:
             block += f'\n        <div class="wp-synopsis-en" lang="en">{en}</div>'
         text_parts.append(block)
-    if w.get("description"):
+    if w.get("description") or w.get("entry"):
         top = ' style="margin-top:34px"' if text_parts else ""
-        text_parts.append(f'<p class="wp-label"{top}>ABOUT THIS WORK</p>\n        <p>{e(w["description"])}</p>')
+        body = ""
+        if w.get("entry"):  # コンテストに応募中など
+            body += f'<p class="wp-entry">{e(w["entry"])}</p>'
+        if w.get("description"):
+            body += f'<p>{e(w["description"])}</p>'
+        text_parts.append(f'<p class="wp-label"{top}>ABOUT THIS WORK</p>\n        {body}')
     top = ' style="margin-top:34px"' if text_parts else ""
     text_parts.append(f'<p class="wp-label"{top}>TOOLS</p>\n        {tools_html(w.get("tools"))}')
+    if w.get("credits"):  # 映像：Higgsfield（画像モデル…）のような細かいクレジット
+        lines = "".join(f"<li>{e(c)}</li>" for c in w["credits"])
+        text_parts.append(f'<ul class="wp-credits">{lines}</ul>')
 
     award = w.get("award")
     award_html = ""

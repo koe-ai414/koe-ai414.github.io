@@ -14,6 +14,8 @@
   tools    : 使用ツール
   synopsis : あらすじ（ja＝日本語、en＝英語。段落ごとに分ける）
   description : 作品ページの説明文（なくてもOK）
+  entry    : コンテストに応募中などの一言（なくてもOK）
+  credits  : 細かいクレジット（映像：◯◯ のように1行ずつ）
   award    : 受賞（ハンコになります）
   extras   : 同じページにのせる別バージョン
 */
@@ -67,6 +69,27 @@ window.WORKS = [
         ]
       }
     ]
+  },
+  {
+    "id": "gear",
+    "title": "ギアプロモーションのCM",
+    "type": "self",
+    "date": "2026/12",
+    "duration": "1:08",
+    "orientation": "landscape",
+    "poster": "assets/works/gear/poster.jpg",
+    "video": "assets/works/gear/gear.mp4",
+    "tools": [
+      "Higgsfield",
+      "ElevenLabs"
+    ],
+    "credits": [
+      "映像：Higgsfield（画像モデル：Seedream 5.0 Pro／動画モデル：MAGI-2）",
+      "音楽：Higgsfield（ElevenLabs Music v2.5）",
+      "声・効果音の一部：ElevenLabs"
+    ],
+    "entry": "Chroma Awards Season 2 応募作品（Ad部門 Experimental & Open Format）",
+    "description": "ロボットタレント事務所「GEAR PROMOTION」のCMとして制作したショートフィルム。SF映画の撮影現場から始まり、戦っていたロボットが実は俳優だったという展開のあと、事務所の社長が所属するロボットタレントたちを紹介していく。「遠い未来、または近い将来、本当にありそうなロボットのCM」を目指して制作。"
   },
   {
     "id": "greenlight",
