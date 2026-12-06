@@ -13,6 +13,19 @@
     } catch (err) { /* データが読めないときはハンコなし */ }
   }
 
+  // 動画の真ん中の丸い再生マーク：再生中は消して、最初と最後に出す。押すと再生
+  document.querySelectorAll(".wp-player").forEach((box) => {
+    const v = box.querySelector("video");
+    const mark = box.querySelector(".wp-play");
+    if (!v || !mark) return;
+    const show = () => box.classList.remove("is-playing");
+    const hide = () => box.classList.add("is-playing");
+    v.addEventListener("play", hide);
+    v.addEventListener("ended", show);
+    v.addEventListener("pause", () => { if (v.currentTime < 0.05) show(); });
+    mark.addEventListener("click", () => { v.play().catch(() => {}); });
+  });
+
   // ふわっと表示
   const io = new IntersectionObserver((es) => es.forEach((e) => {
     if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }

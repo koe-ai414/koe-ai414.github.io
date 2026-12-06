@@ -72,7 +72,7 @@ window.WORKS = [
   },
   {
     "id": "gear",
-    "title": "ギアプロモーションのCM",
+    "title": "GEAR PROMOTIONのCM",
     "type": "self",
     "date": "2026/12",
     "duration": "1:08",
@@ -89,7 +89,7 @@ window.WORKS = [
       "声・効果音の一部：ElevenLabs"
     ],
     "entry": "Chroma Awards Season 2 応募作品（Ad部門 Experimental & Open Format）",
-    "description": "ロボットタレント事務所「GEAR PROMOTION」のCMとして制作したショートフィルム。SF映画の撮影現場から始まり、戦っていたロボットが実は俳優だったという展開のあと、事務所の社長が所属するロボットタレントたちを紹介していく。「遠い未来、または近い将来、本当にありそうなロボットのCM」を目指して制作。"
+    "description": "架空のロボットタレント事務所「GEAR PROMOTION」のCMとして制作したショートフィルム。SF映画の撮影現場から始まり、戦っていたロボットが実は俳優だったという展開のあと、事務所の社長が所属するロボットタレントたちを紹介していく。「遠い未来、または近い将来、本当にありそうなロボットのCM」を目指して制作。"
   },
   {
     "id": "greenlight",

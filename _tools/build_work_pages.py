@@ -34,6 +34,11 @@ SNS = [
 ]
 
 
+# 動画の真ん中に出す、丸い再生マーク（再生が始まると消える）
+PLAY_MARK = ('<span class="wp-play" aria-hidden="true"><svg viewBox="0 0 14 16">'
+             '<path d="M0 0l14 8-14 8z" fill="currentColor"/></svg></span>')
+
+
 def load_works():
     src = (ROOT / "works.js").read_text(encoding="utf-8")
     body = src[src.index("window.WORKS"):]
@@ -68,7 +73,7 @@ def player_html(w):
                 f'allowfullscreen loading="lazy" title="{e(w["title"])}"></iframe></div>')
     cls = "wp-player is-portrait" if w.get("orientation") == "portrait" else "wp-player"
     return (f'<div class="{cls}"><video src="../{e(w["video"])}" poster="../{e(w["poster"])}" '
-            f'controls playsinline preload="metadata"></video></div>')
+            f'controls playsinline preload="metadata"></video>{PLAY_MARK}</div>')
 
 
 def pager_link(w, cls, label):
@@ -124,7 +129,7 @@ def page(w, prev_w, next_w):
       <p class="wp-label">{e(x.get("label", "OTHER VERSION"))}</p>
       <h2 class="wp-extra-title">{e(x["title"])}</h2>
       {meta_html("Date " + x["date"] if x.get("date") else "", x.get("duration"))}
-      <div class="wp-player"><video src="../{e(x["video"])}" poster="../{e(x["poster"])}" controls playsinline preload="metadata"></video></div>
+      <div class="wp-player"><video src="../{e(x["video"])}" poster="../{e(x["poster"])}" controls playsinline preload="metadata"></video>{PLAY_MARK}</div>
       <p class="wp-label" style="margin-top:26px">TOOLS</p>
       {tools_html(x.get("tools"))}
     </section>'''

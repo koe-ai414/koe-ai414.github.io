@@ -486,6 +486,23 @@ main { position: relative; }
   .wp-tiktok { width: min(340px, 100%, calc((100vh - 230px) * 325 / 578)); }
 }
 
+/* 作品ページ：動画の真ん中の丸い再生マーク */
+.wp-play {
+  position: absolute; left: 50%; top: 50%; z-index: 2;
+  width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%;
+  display: grid; place-items: center; cursor: pointer;
+  background: rgba(250, 246, 238, .92); color: var(--accent);
+  box-shadow: 0 6px 18px rgba(43, 33, 24, .28);
+  transition: opacity .25s ease, transform .25s ease;
+}
+.wp-play svg { width: 20px; height: 20px; margin-left: 4px; }
+.wp-player:hover .wp-play { transform: scale(1.08); }
+.wp-player.is-playing .wp-play { opacity: 0; transform: scale(.85); pointer-events: none; }
+@media (max-width: 720px) {
+  .wp-play { width: 52px; height: 52px; margin: -26px 0 0 -26px; }
+  .wp-play svg { width: 16px; height: 16px; }
+}
+
 /* 応募中の一言・細かいクレジット */
 .wp-entry { display: inline-block; margin: 0 0 14px !important; padding: 6px 14px; border-radius: 99px; background: var(--biscuit); font-size: 13px; font-weight: 700; color: var(--ink) !important; }
 .wp-credits { list-style: none; margin: 16px 0 0; padding: 0; font-size: 13px; line-height: 1.9; color: var(--sub); }
