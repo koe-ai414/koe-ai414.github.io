@@ -97,6 +97,10 @@ button { font: inherit; color: inherit; }
 .marmot.is-standing .marmot-stand { opacity: 1; transform: translateX(-50%) scale(1); }
 /* 10コマの走り（0.4秒で1周） */
 @keyframes run-cycle { to { background-position: 111.111% 0; } }
+/* 立っているマーモットは押せる（押すとバンザイか手ふり：gesture.js） */
+.runner.is-standing .marmot-stand, .stamp-wrap.is-stamped .stamp-marmot { pointer-events: auto; cursor: pointer; }
+.marmot-gesture { position: absolute; z-index: 4; pointer-events: none; background-repeat: no-repeat; }
+html.marmot-hover, html.marmot-hover * { cursor: pointer !important; }
 
 /* ---------- ヘッダー ---------- */
 .site-header {
@@ -251,7 +255,8 @@ main { position: relative; }
 .contact { padding-top: clamp(120px, 16vw, 200px); }
 .contact-wrap { max-width: 720px; margin: 0 auto; }
 .contact-lead { margin: 18px 0 40px; color: var(--sub); }
-.form { position: relative; z-index: 12; }
+.form { position: relative; z-index: 12; pointer-events: none; }
+.form > :not(.stand-spot) { pointer-events: auto; } /* 送信ボタンの下に立つマーモットを押せるように、余白だけ素通り */
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .field { margin: 0 0 26px; padding: 0; border: 0; min-width: 0; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
@@ -491,8 +496,10 @@ main { position: relative; }
 /* PCでは、動画が画面からはみ出さない大きさに（スマホはこれまでどおり） */
 @media (min-width: 721px) {
   .wp-player { width: min(100%, 880px, calc((100vh - 230px) * 16 / 9)); margin-left: auto; margin-right: auto; }
-  .wp-player.is-portrait { width: min(380px, 100%, calc((100vh - 230px) * 9 / 16)); }
-  .wp-tiktok { width: min(340px, 100%, calc((100vh - 230px) * 325 / 578)); }
+  /* 縦型の動画（Newtake）も、Flova の TikTok と同じ大きさに */
+  .wp-player.is-portrait { width: min(100%, max(300px, min(440px, calc((100vh - var(--header-h) - 48px) * 9 / 16)))); }
+  /* TikTok（Flova）：画面の高さに収まるいちばん大きいサイズ（ヘッダーと少しの余白を引いた高さ）。最大幅440px */
+  .wp-tiktok { width: min(100%, max(300px, min(440px, calc((100vh - var(--header-h) - 48px) * 325 / 578)))); }
 }
 
 /* 作品ページ：動画の真ん中の丸い再生マーク */

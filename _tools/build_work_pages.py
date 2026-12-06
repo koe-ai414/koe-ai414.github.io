@@ -205,6 +205,7 @@ def page(w, prev_w, next_w):
 
   <script src="../stamp.js"></script>
   <script src="../work.js"></script>
+  <script src="../gesture.js"></script>
 </body>
 </html>
 '''
