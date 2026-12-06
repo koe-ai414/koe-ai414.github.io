@@ -41,12 +41,13 @@
         <div class="work-meta">
           <h3 class="work-title">${esc(w.title)}</h3>
           <span class="work-type">${TYPE_LABEL[w.type] || ""}${w.date ? " · " + esc(w.date) : (w.year ? " · " + esc(w.year) : "")}</span>
-        </div>`;
+        </div>${w.award ? `
+        <p class="work-award"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="8" r="3" fill="currentColor"/></svg><span>${[].concat(w.award.card || `${w.award.name} ${w.award.result || w.award.rank}`).map(esc).join("<br>")}</span></p>` : ""}`;
     const page = w.page || (w.id ? `works/${w.id}.html` : "");
     const card = page
       ? `<a class="work-card" href="${esc(page)}">${inner}</a>`
       : `<button class="work-card" type="button" data-index="${i}" aria-label="${esc(w.title)} を見る">${inner}</button>`;
-    const award = w.award && window.Stamp ? window.Stamp.badge(w.award, "assets/marmot-stand.png", "award-badge") : "";
+    const award = w.award && window.Stamp ? window.Stamp.badge(w.award, "assets/marmot-stand.png", "award-badge", { crisp: true }) : "";
     return `
     <li class="work reveal${w.award ? " has-award" : ""}" data-type="${esc(w.type)}" style="transition-delay:${(i % 3) * 90}ms">
       ${card}${award}

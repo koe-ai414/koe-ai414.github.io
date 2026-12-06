@@ -16,7 +16,7 @@
   description : 作品ページの説明文（なくてもOK）
   entry    : コンテストに応募中などの一言（なくてもOK）
   credits  : 細かいクレジット（映像：◯◯ のように1行ずつ）
-  award    : 受賞（ハンコになります）
+  award    : 受賞（ハンコになります。card は Works 一覧でタイトルの下に出す一言。["1行目", "2行目"] で2行に）
   extras   : 同じページにのせる別バージョン
 */
 window.WORKS = [
@@ -52,7 +52,8 @@ window.WORKS = [
       "ring": "動画AIハッカソン2026 ✦ MakeAI主催 ✦ sponsored by PolloAI ✦ ",
       "org": "MakeAI主催 sponsored by PolloAI",
       "name": "動画AIハッカソン2026",
-      "result": "3位"
+      "result": "3位",
+      "card": ["MakeAI主催 sponsored by PolloAI", "動画AIハッカソン2026　3位"]
     },
     "extras": [
       {
@@ -174,7 +175,8 @@ window.WORKS = [
       "ring": "Halloween Creation Cup 2026 ✦ SousakuAI ✦ ",
       "org": "Halloween Creation Cup 2026｜SousakuAI",
       "name": "Sousaku特別賞",
-      "result": "受賞"
+      "result": "受賞",
+      "card": "Halloween Creation Cup 2026　Sousaku特別賞"
     }
   },
   {

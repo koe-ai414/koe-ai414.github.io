@@ -197,6 +197,9 @@ main { position: relative; }
 .work-play svg { width: 14px; height: 14px; margin-left: 3px; }
 .work-meta { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 14px; }
 .work-title { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.5; }
+/* 受賞作：タイトルの下に賞の名前（ハンコと同じ朱色） */
+.work-award { display: flex; align-items: flex-start; gap: 6px; margin: 2px 0 0; font-size: 13px; font-weight: 700; line-height: 1.6; color: #AE3520; }
+.work-award svg { flex: none; width: 13px; height: 13px; margin-top: .25em; color: #D2452C; }
 .work-type { flex: none; font-size: 12px; color: var(--sub); letter-spacing: .08em; }
 
 /* ---------- About ---------- */
@@ -377,6 +380,8 @@ main { position: relative; }
   position: absolute; z-index: 14; top: -32px; right: -16px; width: 108px;
 }
 .award-badge .stamp-marmot { height: 62px; right: 82%; top: -30px; }
+/* 一覧のハンコは、サムネイルの上でも赤がにごらないように（重ねて暗くしない）。ふちに薄い白をそえて、くっきり */
+.award-badge .stamp { mix-blend-mode: normal; filter: drop-shadow(0 0 .6px rgba(251, 241, 227, .9)) drop-shadow(0 0 1.6px rgba(251, 241, 227, .55)); }
 .work.has-award .work-media { transition: transform .35s cubic-bezier(.2, .8, .2, 1), box-shadow .35s; }
 .work.has-award:has(.is-stamped) .work-media { animation: thump .3s .26s ease-out; }
 @keyframes thump { 40% { transform: translateY(3px) scale(.995); } }
