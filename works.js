@@ -22,8 +22,7 @@
 window.WORKS = [
   {
     "id": "christmas",
-    "title": "クリスマスプレゼント",
-    "en": "Christmas Present",
+    "title": "Christmas Present",
     "type": "self",
     "date": "2026/12",
     "duration": "2:32",
@@ -75,7 +74,7 @@ window.WORKS = [
     "id": "gear",
     "title": "GEAR PROMOTIONのCM",
     "type": "self",
-    "date": "2026/12",
+    "date": "2026/11",
     "duration": "1:08",
     "orientation": "landscape",
     "poster": "assets/works/gear/poster.jpg",
@@ -96,7 +95,7 @@ window.WORKS = [
     "id": "greenlight",
     "title": "GREENLIGHT ～ALL OF ME　IDEA MEETING～｜Trailer",
     "type": "self",
-    "date": "2026/12",
+    "date": "2026/11",
     "duration": "1:14",
     "orientation": "landscape",
     "poster": "assets/works/greenlight/poster.jpg",
