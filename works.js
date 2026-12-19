@@ -31,7 +31,7 @@ window.WORKS = [
     "video": "assets/works/christmas/christmas.mp4",
     "tools": [
       "AZ8",
-      "ElevenLabs"
+      "Seed Audio 1.5"
     ],
     "synopsis": {
       "ja": [
