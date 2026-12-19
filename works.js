@@ -21,55 +21,55 @@
 */
 window.WORKS = [
   {
-    "id": "yamada",
-    "title": "山田くんの遅刻の理由",
-    "en": "Why Yamada Was Late",
+    "id": "christmas",
+    "title": "クリスマスプレゼント",
+    "en": "Christmas Present",
     "type": "self",
-    "date": "2026/10",
-    "duration": "1:00",
+    "date": "2026/12",
+    "duration": "2:32",
     "orientation": "landscape",
-    "poster": "assets/works/yamada/poster.jpg",
-    "video": "assets/works/yamada/yamada.mp4",
+    "poster": "assets/works/christmas/poster.jpg",
+    "video": "assets/works/christmas/christmas.mp4",
     "tools": [
-      "Higgsfield",
-      "ElevenLabs",
-      "Pollo AI"
+      "AZ8",
+      "ElevenLabs"
     ],
     "synopsis": {
       "ja": [
-        "山田くんは学校に遅刻した。その日の放課後、先生は職員室で山田くんに遅刻した理由を聞く。その理由が意外なもので.... 山田くんの遅刻の理由とは…？",
-        "AI生成の短編コメディ。"
+        "クリスマスの夜、プレゼントを配り終えて家に帰ってきたサンタ。",
+        "すると、トナカイたちがサンタのためのプレゼントを用意して待っていた。ずっしりと重いその箱の中身とは……？"
       ],
       "en": [
-        "Yamada was late for school. That day, after school, his teacher asks him in the staff room why he was late. The reason turns out to be something completely unexpected.... What was Yamada's reason for being late...?",
-        "An AI-generated short comedy."
+        "On Christmas night, Santa comes home after delivering all the presents.",
+        "His reindeer are waiting for him with a present of his own. The box is surprisingly heavy... What could be inside?"
       ]
     },
-    "description": "MakeAI主催・PolloAI協賛の「動画AIハッカソン2026」で、3位をいただいた自主制作のショートアニメーションです。",
-    "award": {
-      "rank": "3位",
-      "rankEn": "3RD PLACE",
-      "ring": "動画AIハッカソン2026 ✦ MakeAI主催 ✦ sponsored by PolloAI ✦ ",
-      "org": "MakeAI主催 sponsored by PolloAI",
-      "name": "動画AIハッカソン2026",
-      "result": "3位",
-      "card": ["MakeAI主催 sponsored by PolloAI", "動画AIハッカソン2026　3位"]
+    "description": "AZ8のコンテストに向けて制作した作品です。"
+  },
+  {
+    "id": "documentary",
+    "title": "Documentary Film",
+    "type": "self",
+    "date": "2026/12",
+    "duration": "1:30",
+    "orientation": "landscape",
+    "poster": "assets/works/documentary/poster.jpg",
+    "video": "assets/works/documentary/documentary.mp4",
+    "tools": [
+      "Higgsfield",
+      "ElevenLabs"
+    ],
+    "synopsis": {
+      "ja": [
+        "自分のドキュメンタリー映画を撮ってもらえることになった紳士。この日のためにスーツまで仕立てて、張り切って撮影にのぞむ。",
+        "ところが撮影の途中で、思いもよらない知らせが届く……。"
+      ],
+      "en": [
+        "A gentleman is delighted that a documentary film is being made about him. He even had a suit custom-made for the occasion.",
+        "But in the middle of the shoot, some unexpected news arrives...."
+      ]
     },
-    "extras": [
-      {
-        "label": "BRUSH-UP VERSION",
-        "title": "2分にブラッシュアップしたバージョン",
-        "date": "2026/11",
-        "duration": "2:06",
-        "poster": "assets/works/yamada/poster-2min.jpg",
-        "video": "assets/works/yamada/yamada-2min.mp4",
-        "tools": [
-          "Higgsfield",
-          "ElevenLabs",
-          "Filmora"
-        ]
-      }
-    ]
+    "description": "Higgsfieldの48時間AI動画ハッカソン「RUN:TIME」に向けて制作した作品です。"
   },
   {
     "id": "gear",
@@ -122,28 +122,58 @@ window.WORKS = [
     "description": "ElevenLabsのコンテスト「Year of More」に向けて制作した予告編です。"
   },
   {
-    "id": "kame",
-    "title": "かめとうさぎと勝負",
+    "id": "yamada",
+    "title": "山田くんの遅刻の理由",
+    "en": "Why Yamada Was Late",
     "type": "self",
-    "date": "2026/11",
-    "duration": "1:30",
+    "date": "2026/10",
+    "duration": "1:00",
     "orientation": "landscape",
-    "poster": "assets/works/kame/poster.jpg",
-    "video": "assets/works/kame/kame.mp4",
+    "poster": "assets/works/yamada/poster.jpg",
+    "video": "assets/works/yamada/yamada.mp4",
     "tools": [
-      "TapNow",
-      "ElevenLabs"
+      "Higgsfield",
+      "ElevenLabs",
+      "Pollo AI"
     ],
     "synopsis": {
       "ja": [
-        "ある日、うさぎとかめは、ささいなことから言い合いになり、ある勝負をすることに。",
-        "勝負に勝つのは、はたしてうさぎか、それともかめか……。"
+        "山田くんは学校に遅刻した。その日の放課後、先生は職員室で山田くんに遅刻した理由を聞く。その理由が意外なもので.... 山田くんの遅刻の理由とは…？",
+        "AI生成の短編コメディ。"
       ],
       "en": [
-        "One day, the rabbit and the tortoise get into an argument over something trivial, and decide to settle it with a contest.",
-        "Who will win — the rabbit, or the tortoise...?"
+        "Yamada was late for school. That day, after school, his teacher asks him in the staff room why he was late. The reason turns out to be something completely unexpected.... What was Yamada's reason for being late...?",
+        "An AI-generated short comedy."
       ]
-    }
+    },
+    "description": "MakeAI主催・PolloAI協賛の「動画AIハッカソン2026」で、3位をいただいた自主制作のショートアニメーションです。",
+    "award": {
+      "rank": "3位",
+      "rankEn": "3RD PLACE",
+      "ring": "動画AIハッカソン2026 ✦ MakeAI主催 ✦ sponsored by PolloAI ✦ ",
+      "org": "MakeAI主催 sponsored by PolloAI",
+      "name": "動画AIハッカソン2026",
+      "result": "3位",
+      "card": [
+        "MakeAI主催 sponsored by PolloAI",
+        "動画AIハッカソン2026　3位"
+      ]
+    },
+    "extras": [
+      {
+        "label": "BRUSH-UP VERSION",
+        "title": "2分にブラッシュアップしたバージョン",
+        "date": "2026/11",
+        "duration": "2:06",
+        "poster": "assets/works/yamada/poster-2min.jpg",
+        "video": "assets/works/yamada/yamada-2min.mp4",
+        "tools": [
+          "Higgsfield",
+          "ElevenLabs",
+          "Filmora"
+        ]
+      }
+    ]
   },
   {
     "id": "vampire",
