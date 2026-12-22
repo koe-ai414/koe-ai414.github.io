@@ -142,6 +142,15 @@ def page(w, prev_w, next_w):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google アナリティクス（手元の確認用では数えない） -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LEJRC35C74"></script>
+  <script>
+    window["ga-disable-G-LEJRC35C74"] = /^(localhost|127\\.0\\.0\\.1)$/.test(location.hostname);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag("js", new Date());
+    gtag("config", "G-LEJRC35C74");
+  </script>
   <title>{e(title)} — Koei / こうえい</title>
   <meta name="description" content="{e(desc)}">
   <meta property="og:type" content="article">

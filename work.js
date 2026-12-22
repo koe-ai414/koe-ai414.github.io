@@ -26,6 +26,18 @@
     mark.addEventListener("click", () => { v.play().catch(() => {}); });
   });
 
+  // どの作品が再生されたかを Google アナリティクスで数える（1回の表示につき1回ずつ）
+  document.querySelectorAll(".wp-player video").forEach((v) => {
+    const extra = v.closest(".wp-extra");
+    const h = extra ? extra.querySelector(".wp-extra-title") : document.querySelector(".wp-title");
+    const send = (name) => {
+      if (typeof window.gtag !== "function") return;
+      window.gtag("event", name, { video_title: h ? h.textContent.trim() : document.title, video_provider: "portfolio" });
+    };
+    v.addEventListener("play", () => send("video_start"), { once: true });
+    v.addEventListener("ended", () => send("video_complete"), { once: true });
+  });
+
   // ふわっと表示
   const io = new IntersectionObserver((es) => es.forEach((e) => {
     if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
