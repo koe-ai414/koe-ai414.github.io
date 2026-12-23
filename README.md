@@ -15,8 +15,8 @@ HTML・CSS・JSだけの静的サイトです。GitHub Pagesにそのまま置�
   - `marmot-run-10frames.png` … 走る10コマ（走りの動画から切り出し・背景透過）
   - `marmot-run-4frames.png` … 最初の4コマ版（いまは使っていない）
   - `marmot-stand.png` … 正面立ち（背景透過）
-  - `marmot-about.jpg` … About の油彩マーモット
-  - `marmot-cursor.png` … ブラウザのタブに出る小さいアイコン
+  - `koei-icon.jpg` … About のアイコン（送ったリンクに出る絵は `koei-icon-share.jpg`）
+  - `koei-icon-tab.png` … ブラウザのタブに出る小さいアイコン
   - `works/yamada/` … 作品の動画（Web用に軽くしたもの）とサムネイル
   - `previews/` … 作品の短いプレビュー動画やサムネイルを入れる場所
 

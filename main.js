@@ -379,7 +379,7 @@
   // 一度ローディングを見たら（途中でほかのページへ行っても）、次からは出さない
   try { sessionStorage.setItem(SEEN_KEY, "1"); } catch { /* 保存できなくても動く */ }
 
-  const srcs = ["assets/marmot-run-10frames.png", "assets/marmot-stand.png", "assets/marmot-about.jpg"];
+  const srcs = ["assets/marmot-run-10frames.png", "assets/marmot-stand.png", "assets/koei-icon.jpg"];
   let loaded = 0;
   srcs.forEach((s) => { const im = new Image(); im.onload = im.onerror = () => loaded++; im.src = s; });
 
